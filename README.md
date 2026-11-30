@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**125** solved · 111 problems · 11 labs · 3 math
+**126** solved · 112 problems · 11 labs · 3 math
 
 ![Coverage](./coverage.svg)
 
@@ -103,6 +103,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2026-11-12 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
 | [Elbow Method for K-Means](https://www.deep-ml.com/problems/827) | medium | 2026-11-30 | [solution](problems/0827-elbow-method-for-k-means) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-11-27 | [solution](problems/0205-entropy-cross-entropy) |
+| [Image Segmentation via K-Means Clustering](https://www.deep-ml.com/problems/832) | medium | 2026-11-30 | [solution](problems/0832-image-segmentation-via-k-means-clustering) |
 | [Implement a ResNet Basic Block](https://www.deep-ml.com/problems/917) | medium | 2026-11-27 | [solution](problems/0917-implement-a-resnet-basic-block) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-10-16 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Implement K-Means++ Initialization](https://www.deep-ml.com/problems/362) | medium | 2026-11-28 | [solution](problems/0362-implement-k-means-initialization) |
