@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**128** solved · 112 problems · 11 labs · 3 math · 2 intuition
+**129** solved · 112 problems · 11 labs · 4 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -146,6 +146,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Class Imbalance and Proper Scoring](https://www.deep-ml.com/math-problems/44) | easy | 2026-10-21 | [solution](math/0044-class-imbalance-and-proper-scoring) |
+| [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-01 | [solution](math/0001-derivatives-and-gradients) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-10-21 | [solution](math/0030-ml-workflow-basics) |
 | [Classification Trees: Gini, Entropy and Information Gain](https://www.deep-ml.com/math-problems/113) | medium | 2026-11-25 | [solution](math/0113-classification-trees-gini-entropy-and-information-gain) |
 
