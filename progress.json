@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:07:23.678Z",
+  "generated_at": "2026-12-11T11:44:19.831Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1849,6 +1849,19 @@
       "last_pushed_at": "2026-12-09T04:07:22.320Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:783": {
+      "kind": "problem",
+      "id": "783",
+      "title": "Multi-layer ViT Feature Concatenation",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/783",
+      "path": "problems/0783-multi-layer-vit-feature-concatenation",
+      "first_solved_at": "2026-12-11T11:44:15.810Z",
+      "last_pushed_at": "2026-12-11T11:44:15.810Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
