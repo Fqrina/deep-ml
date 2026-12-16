@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**153** solved · 125 problems · 15 labs · 5 math · 8 intuition
+**154** solved · 125 problems · 15 labs · 5 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -176,6 +176,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-01 | [solution](intuition/running-average-average-on-the-go) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-01 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-13 | [solution](intuition/grade-calculator-grade-calculator) |
+| [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-16 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-16 | [solution](intuition/how-spread-out-how-spread-out) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-13 | [solution](intuition/the-billionaire-the-billionaire) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-16 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
