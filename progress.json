@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:52:17.414Z",
+  "generated_at": "2026-12-17T04:53:05.563Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -2042,6 +2042,19 @@
       "path": "problems/1229-binary-cross-entropy-from-logits",
       "first_solved_at": "2026-12-17T04:52:15.516Z",
       "last_pushed_at": "2026-12-17T04:52:15.516Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:1234": {
+      "kind": "problem",
+      "id": "1234",
+      "title": "One SGD Update Step",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1234",
+      "path": "problems/1234-one-sgd-update-step",
+      "first_solved_at": "2026-12-17T04:53:03.717Z",
+      "last_pushed_at": "2026-12-17T04:53:03.717Z",
       "language": "python",
       "lines": 15
     }
